@@ -31,3 +31,18 @@ pwd
 ls
 cat game.txt
 git status
+git switch -c feature/player-menu
+git branch
+touch player-menu.txt
+echo "Player menu started" >> player-menu.txt
+cat player-menu.txt
+git status
+git add player-menu.txt
+git status
+git commit -m "Add player menu"
+git log
+git push
+git push --set-upstream origin feature/player-menu
+git log
+
+
