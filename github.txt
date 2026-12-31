@@ -70,5 +70,31 @@ git pull
 ls
 cat player-menu.txt
 git log
+touch settings.txt
+echo "difficulty=normal" >> settings.txt
+cat settings.txt
+git status
+git add settings.txt
+git status
+git commit -m "Add settings"
+git log
+
+
+
+
+
+git pull
+git config pull.rebase false
+git pull
+vim settings.txt
+git status
+git add settings.txt
+git status
+git commit -m "Resolve settings conflict"
+git log
+git push
+git log
+
+
 
 
