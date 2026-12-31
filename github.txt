@@ -13,4 +13,12 @@ git remote -v
 git push -u origin main
 git log
 cd ../
+mkdir pixel-quest-clone
+cd pixel-quest-clone
+git clone https://github.com/eliyabar6/pixel-quest.git
+cd pixel-quest
+pwd
+ls
+cat game.txt
+git status
 
