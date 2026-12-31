@@ -1,0 +1,13 @@
+mkdir pixel-quest
+cd pixel-quest
+pwd
+touch game.txt
+git clone https://github.com/eliyabar6/pixel-quest.git
+mv geme pixel-quset 
+git status
+git add game.txt
+git status
+git commit -m "added_game"
+git log
+git push
+git log
