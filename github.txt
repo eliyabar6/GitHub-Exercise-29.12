@@ -46,3 +46,18 @@ git push --set-upstream origin feature/player-menu
 git log
 
 
+
+
+
+
+
+git checkout feature/player-menu
+git branch
+cat player-menu.txt
+echo "Player menu started with Start Game, Settings, and Exit buttons" > player-menu.txt
+cat player-menu.txt
+git add player-menu.txt
+git status
+git commit -m "Clarify player menu description"
+git push
+git log
