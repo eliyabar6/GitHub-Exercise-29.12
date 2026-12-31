@@ -2,12 +2,15 @@ mkdir pixel-quest
 cd pixel-quest
 pwd
 touch game.txt
-git clone https://github.com/eliyabar6/pixel-quest.git
-mv geme pixel-quset 
-git status
+echo "Game project ready" >> game.txt
+git init
 git add game.txt
 git status
 git commit -m "added_game"
 git log
-git push
+git remote add origin https://github.com/eliyabar6/pixel-quest.git
+git remote -v
+git push -u origin main
 git log
+cd ../
+
