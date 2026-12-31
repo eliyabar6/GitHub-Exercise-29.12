@@ -21,4 +21,13 @@ pwd
 ls
 cat game.txt
 git status
-
+cd ../
+mkdir pixel-quest-clone
+cd pixel-quest-clone
+pwd
+git clone https://github.com/eliyabar6/pixel-quest.git
+cd pixel-quest
+pwd
+ls
+cat game.txt
+git status
