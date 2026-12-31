@@ -61,3 +61,14 @@ git status
 git commit -m "Clarify player menu description"
 git push
 git log
+
+
+
+git checkout main
+git branch
+git pull
+ls
+cat player-menu.txt
+git log
+
+
